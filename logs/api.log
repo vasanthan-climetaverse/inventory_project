@@ -1,0 +1,71 @@
+[2025-10-11 10:04:03,762] INFO django.request POST /api/login/ -> 200 (SUCCESS) | Time: 1.44s
+[2025-10-11 10:04:03,854] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.07s
+[2025-10-11 10:04:03,941] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.08s
+[2025-10-11 11:04:41,943] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.08s
+[2025-10-11 11:04:41,944] WARNING django.request Unauthorized: /api/user/
+[2025-10-11 11:04:41,950] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.00s
+[2025-10-11 11:04:41,952] WARNING django.request Unauthorized: /api/user/
+[2025-10-11 11:04:42,179] INFO django.request POST /api/token/refresh/ -> 200 (SUCCESS) | Time: 0.22s
+[2025-10-11 11:04:42,184] INFO django.request POST /api/token/refresh/ -> 200 (SUCCESS) | Time: 0.23s
+[2025-10-11 11:04:42,281] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.09s
+[2025-10-11 11:04:42,382] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.10s
+[2025-10-11 16:41:38,012] WARNING django.request Not Found: /
+[2025-10-11 16:41:38,083] WARNING django.request Not Found: /favicon.ico
+[2025-10-11 16:41:43,584] INFO django.request [TODAY] GET /api/items/ -> 200 (SUCCESS) | Time: 0.29s
+[TODAY] [2025-10-11 17:32:10] WARNING django.request Not Found: /
+[TODAY] [2025-10-11 17:32:19] INFO django.request GET /api/items/ -> 200 (SUCCESS) | Time: 0.13s
+[TODAY] [2025-10-11 17:32:30] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.01s
+[TODAY] [2025-10-11 17:32:30] WARNING django.request Unauthorized: /api/user/
+[TODAY] [2025-10-11 17:32:36] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.01s
+[TODAY] [2025-10-11 17:32:36] WARNING django.request Unauthorized: /api/user/
+[TODAY] [2025-10-11 17:32:39] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.01s
+[TODAY] [2025-10-11 17:32:39] WARNING django.request Unauthorized: /api/user/
+[TODAY] [2025-10-11 17:32:44] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.01s
+[TODAY] [2025-10-11 17:32:44] WARNING django.request Unauthorized: /api/user/
+[TODAY] [2025-10-11 17:32:47] INFO django.request GET /api/orders/ -> 200 (SUCCESS) | Time: 0.19s
+[TODAY] [2025-10-11 17:32:56] INFO django.request GET /api/orders/ -> 200 (SUCCESS) | Time: 0.09s
+[2025-10-13 09:27:08,434] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.06s
+[2025-10-13 09:27:08,434] WARNING django.request Unauthorized: /api/user/
+[2025-10-13 09:27:17,988] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.01s
+[2025-10-13 09:27:17,988] WARNING django.request Unauthorized: /api/user/
+[2025-10-13 09:27:28,426] INFO django.request GET /api/order/ -> 404 (FAILURE) | Time: 0.01s
+[2025-10-13 09:27:28,426] WARNING django.request Not Found: /api/order/
+[2025-10-13 09:27:37,913] INFO django.request GET /api/orders/ -> 200 (SUCCESS) | Time: 0.10s
+[TODAY] [2025-10-13 09:30:14] INFO django.request GET /api/login/ -> 405 (FAILURE) | Time: 0.05s
+[TODAY] [2025-10-13 09:30:14] WARNING django.request Method Not Allowed: /api/login/
+[TODAY] [2025-10-13 09:30:26] INFO django.request GET /api/signup/ -> 405 (FAILURE) | Time: 0.01s
+[TODAY] [2025-10-13 09:30:26] WARNING django.request Method Not Allowed: /api/signup/
+[[TODAY]2025-10-13 09:39:12] INFO django.request GET /api/items/ -> 200 (SUCCESS) | Time: 0.15s
+[[TODAY]2025-10-13 09:46:38] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.05s
+[[TODAY]2025-10-13 09:46:38] WARNING django.request Unauthorized: /api/user/
+[[TODAY]2025-10-13 09:46:38] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.00s
+[[TODAY]2025-10-13 09:46:38] WARNING django.request Unauthorized: /api/user/
+[[TODAY]2025-10-13 09:46:38] INFO django.request POST /api/token/refresh/ -> 401 (FAILURE) | Time: 0.01s
+[[TODAY]2025-10-13 09:46:38] INFO django.request POST /api/token/refresh/ -> 401 (FAILURE) | Time: 0.00s
+[[TODAY]2025-10-13 09:46:38] WARNING django.request Unauthorized: /api/token/refresh/
+[[TODAY]2025-10-13 09:46:38] WARNING django.request Unauthorized: /api/token/refresh/
+[[TODAY]2025-10-13 09:46:50] INFO django.request POST /api/login/ -> 200 (SUCCESS) | Time: 1.18s
+[[TODAY]2025-10-13 09:46:50] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.07s
+[[TODAY]2025-10-13 09:46:50] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.07s
+[[TODAY]2025-10-13 09:57:35] INFO django.request POST /api/login/ -> 200 (SUCCESS) | Time: 1.21s
+[[TODAY]2025-10-13 09:57:35] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.07s
+[[TODAY]2025-10-13 09:57:35] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.08s
+[[TODAY]2025-10-13 11:58:00] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.03s
+[[TODAY]2025-10-13 11:58:00] WARNING django.request Unauthorized: /api/user/
+[[TODAY]2025-10-13 11:58:03] INFO django.request GET /api/users -> 404 (FAILURE) | Time: 0.01s
+[[TODAY]2025-10-13 11:58:03] WARNING django.request Not Found: /api/users
+[[TODAY]2025-10-13 11:58:07] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.01s
+[[TODAY]2025-10-13 11:58:07] WARNING django.request Unauthorized: /api/user/
+[[TODAY]2025-10-13 11:58:07] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.01s
+[[TODAY]2025-10-13 11:58:07] WARNING django.request Unauthorized: /api/user/
+[[TODAY]2025-10-13 11:58:13] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.01s
+[[TODAY]2025-10-13 11:58:13] WARNING django.request Unauthorized: /api/user/
+[[TODAY]2025-10-13 11:58:17] INFO django.request GET /api/items/ -> 200 (SUCCESS) | Time: 0.19s
+[[TODAY]2025-10-13 16:52:49] WARNING django.request Not Found: /
+[[TODAY]2025-10-13 16:52:49] WARNING django.request Not Found: /favicon.ico
+[[TODAY]2025-10-13 16:53:40] WARNING django.request Not Found: /api/orders/5/
+[[TODAY]2025-10-13 16:53:49] WARNING django.request Unauthorized: /api/user/
+[[TODAY]2025-10-13 16:53:50] WARNING django.request Unauthorized: /api/user/
+[2025-10-13 16:56:33,273] INFO api_logger [2025-10-13T11:26:33.273811+00:00] GET /api/user/ -> 401 (FAILURE) | User: Anonymous | IP: 127.0.0.1 | Time: 0.05s
+[2025-10-13 16:56:38,149] INFO api_logger [2025-10-13T11:26:38.149286+00:00] GET /api/items/ -> 200 (SUCCESS) | User: Anonymous | IP: 127.0.0.1 | Time: 0.10s
+[2025-10-13 16:56:45,934] INFO api_logger [2025-10-13T11:26:45.934748+00:00] GET /api/orders/ -> 200 (SUCCESS) | User: Anonymous | IP: 127.0.0.1 | Time: 0.08s

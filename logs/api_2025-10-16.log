@@ -1,0 +1,5 @@
+[2025-10-16 13:24:48,606] WARNING django.request Not Found: /
+[2025-10-16 13:24:48,672] WARNING django.request Not Found: /favicon.ico
+[2025-10-16 20:21:46,048] WARNING django.request Not Found: /
+[2025-10-16 20:21:46,239] WARNING django.request Not Found: /favicon.ico
+[2025-10-16 20:22:00,157] INFO django.request GET /api/items/ -> 200 (SUCCESS) | Time: 0.29s

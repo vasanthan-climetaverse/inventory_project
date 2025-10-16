@@ -1,0 +1,8 @@
+[2025-10-13 17:09:22,049] INFO api_logger [2025-10-13T11:39:22.049379+00:00] GET /api/items/ -> 200 (SUCCESS) | User: Anonymous | IP: 127.0.0.1 | Time: 0.22s
+[2025-10-13 17:21:38,936] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.04s
+[2025-10-13 17:21:38,937] WARNING django.request Unauthorized: /api/user/
+[2025-10-13 17:21:41,965] INFO django.request GET /api/orders/ -> 200 (SUCCESS) | Time: 0.10s
+[2025-10-13 18:04:13,146] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.03s
+[2025-10-13 18:04:13,148] WARNING django.request Unauthorized: /api/user/
+[2025-10-13 18:04:14,406] INFO django.request GET /api/user/ -> 401 (FAILURE) | Time: 0.01s
+[2025-10-13 18:04:14,407] WARNING django.request Unauthorized: /api/user/

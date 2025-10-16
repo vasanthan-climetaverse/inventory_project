@@ -1,0 +1,41 @@
+[2025-10-15 13:25:37,464] WARNING django.request Not Found: /
+[2025-10-15 13:25:37,512] WARNING django.request Not Found: /
+[2025-10-15 13:25:37,598] WARNING django.request Not Found: /favicon.ico
+[2025-10-15 13:25:43,519] INFO django.request GET /api/items/ -> 200 (SUCCESS) | Time: 0.30s
+[2025-10-15 13:27:59,592] INFO django.request POST /api/items/ -> 201 (SUCCESS) | Time: 0.11s
+[2025-10-15 13:30:12,236] WARNING django.request Not Found: /
+[2025-10-15 13:31:15,053] WARNING django.request Not Found: /admin/inventory/upload
+[2025-10-15 13:37:03,517] WARNING django.request Not Found: /
+[2025-10-15 13:37:07,290] INFO django.request GET /api/items/ -> 200 (SUCCESS) | Time: 0.10s
+[2025-10-15 13:38:29,762] INFO django.request POST /api/upload/ -> 400 (FAILURE) | Time: 0.57s
+[2025-10-15 13:38:29,763] WARNING django.request Bad Request: /api/upload/
+[2025-10-15 13:38:46,890] INFO django.request POST /api/upload/ -> 400 (FAILURE) | Time: 0.04s
+[2025-10-15 13:38:46,891] WARNING django.request Bad Request: /api/upload/
+[2025-10-15 13:39:32,233] INFO django.request POST /api/upload/ -> 201 (SUCCESS) | Time: 0.08s
+[2025-10-15 13:40:44,001] INFO django.request POST /api/upload/ -> 400 (FAILURE) | Time: 0.00s
+[2025-10-15 13:40:44,002] WARNING django.request Bad Request: /api/upload/
+[2025-10-15 13:41:10,266] INFO django.request POST /api/upload/ -> 400 (FAILURE) | Time: 0.00s
+[2025-10-15 13:41:10,266] WARNING django.request Bad Request: /api/upload/
+[2025-10-15 13:41:53,194] INFO django.request POST /api/upload/ -> 201 (SUCCESS) | Time: 0.11s
+[2025-10-15 13:42:23,555] INFO django.request GET /api/upload/ -> 405 (FAILURE) | Time: 0.01s
+[2025-10-15 13:42:23,555] WARNING django.request Method Not Allowed: /api/upload/
+[2025-10-15 13:42:28,114] INFO django.request POST /api/upload/ -> 400 (FAILURE) | Time: 0.01s
+[2025-10-15 13:42:28,115] WARNING django.request Bad Request: /api/upload/
+[2025-10-15 13:42:30,341] INFO django.request OPTIONS /api/upload/ -> 200 (SUCCESS) | Time: 0.01s
+[2025-10-15 13:47:40,852] INFO django.request POST /api/upload/ -> 400 (FAILURE) | Time: 0.03s
+[2025-10-15 13:47:40,852] WARNING django.request Bad Request: /api/upload/
+[2025-10-15 13:48:00,528] INFO django.request POST /api/upload/ -> 400 (FAILURE) | Time: 0.02s
+[2025-10-15 13:48:00,529] WARNING django.request Bad Request: /api/upload/
+[2025-10-15 13:54:51,175] INFO django.request POST /api/login/ -> 200 (SUCCESS) | Time: 0.41s
+[2025-10-15 13:54:51,228] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.04s
+[2025-10-15 13:54:51,265] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.04s
+[2025-10-15 14:01:17,102] INFO django.request POST /api/login/ -> 200 (SUCCESS) | Time: 1.15s
+[2025-10-15 14:01:17,182] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.06s
+[2025-10-15 14:01:17,243] INFO django.request GET /api/user/ -> 200 (SUCCESS) | Time: 0.06s
+[2025-10-15 16:52:07,588] WARNING django.request Not Found: /
+[2025-10-15 16:52:07,713] WARNING django.request Not Found: /favicon.ico
+[2025-10-15 17:23:00,947] INFO django.request GET /api/items/ -> 200 (SUCCESS) | Time: 0.30s
+[2025-10-15 18:04:36,132] INFO django.request GET /api/upload/ -> 405 (FAILURE) | Time: 0.03s
+[2025-10-15 18:04:36,134] WARNING django.request Method Not Allowed: /api/upload/
+[2025-10-15 20:59:42,149] INFO django.request POST /api/upload/ -> 201 (SUCCESS) | Time: 0.25s
+[2025-10-15 21:02:58,411] INFO django.request POST /api/upload/ -> 201 (SUCCESS) | Time: 0.07s
